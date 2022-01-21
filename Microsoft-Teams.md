@@ -1,0 +1,2 @@
+# About Microsoft Teams
+Microsoft Teams is one of the remote working tools developed as part of the Office 365 suites by Microsoft company. This application makes remote working more satisfactory. Its functionality makes it easier for team members to collaborate through its “meeting” feature. Apart from its meeting functionality, it allows people to interact through chat, phone, or video. Users can also share documents and vital information through the platform.
