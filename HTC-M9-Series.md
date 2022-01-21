@@ -1,4 +1,4 @@
-#Why I Love HTC M9
+# Why I Love HTC M9
 
 I currently use the HTC M9 series mobile phone. I am an ardent lover of this mobile brand. The device is designed with a pro case that makes it water resistant and offers protection against dust particles. The phone is portable and durable battery capacity lasting up to 3 hours when fully charged. The stereo speakers make it possible to listen to music and videos without interruptions. It has a mini port for inserting micro sim card of any available network. This allows the features of making and receiving calls from any mobile network.  The 32 GB internal memory storage capacity makes it possible to download eBooks, stream videos or check out the latest digital games while staying connected with friends, family or business colleagues. 
 
