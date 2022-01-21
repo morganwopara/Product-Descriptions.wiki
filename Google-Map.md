@@ -1,0 +1,2 @@
+# Why I Love the Google Map
+The Google map is one of my favourite app. The app is basically used for direction and makes it easier to locate unfamiliar environment. It features the search option which enables the user to type the name of the unfamiliar location. It uses a search algorithm to identify the indicated location on the map. Businesses that are registered in the Google app can be located through the map.
