@@ -1,0 +1,2 @@
+# Why I Love the Chrome Application
+I enjoy browsing a lot with the Google Chrome application. I use it both on my PC and mobile phone. Google, one of the most recognized technology companies in the world, is dedicated to making technology and information a universal commodity available to all. Users of Google Chrome application experience a fast and easy usage while performing regular web browser activities.
