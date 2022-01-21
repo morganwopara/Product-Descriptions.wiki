@@ -1,2 +1,2 @@
-# Product Description for the HP Laptop
+# Why I Love the HP Laptop
 The HP product is my favourite brand. The laptop offers users the flexibility, processing power and functionality needed to work anywhere. From the boardroom to the living room, this convenient laptop delivers when and where you need it to. The HP brand combines cutting-edge design and technological innovation in all its computer hardware, which includes mobile workstations and netbooks. Its efficient power durability makes it the best option for working at the office or from the comfort of your home.
