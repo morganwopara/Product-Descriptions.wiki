@@ -1,1 +1,0 @@
-This page shows some of the descriptions of the product I enjoy using.
